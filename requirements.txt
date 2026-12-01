@@ -1,0 +1,15 @@
+# Carga, unión y preparación de los cuatro CSV
+pandas>=2.1
+
+# Análisis exploratorio y visualización
+matplotlib==3.10.8
+seaborn==0.13.2
+
+# Preprocesamiento, modelo base y evaluación
+scikit-learn>=1.5
+
+# Modelo de comparación para variables categóricas
+catboost>=1.2.8
+
+# Kernel del notebook en VS Code
+ipykernel>=6.29
